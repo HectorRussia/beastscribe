@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101310" />
+  <meta name="description" content="Book Fantasy — เปิดสมุดที่ยังไม่มีใครเขียน และปลุกตำนานในจินตนาการของคุณ" />
+  <title>Book Fantasy — The Unwritten Bestiary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="world" aria-hidden="true" hidden></div>
+  <div class="cinematic-vignette" aria-hidden="true"></div>
+  <div class="cinema-frame" aria-hidden="true"></div>
+  <a class="skip" href="#create">ข้ามไปสร้างบันทึก</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header>
+    <a class="brand" href="#prologue" aria-label="Book Fantasy กลับสู่บทนำ"><span class="brand-mark">BF</span><span>BOOK FANTASY<small>A WORLD WAITING TO BE WRITTEN</small></span></a>
+    <nav aria-label="เมนูหลัก"><a href="#encounter">สำรวจตำนาน</a><button id="sound" aria-pressed="true">เสียง: รอคลิก / แตะ</button><button id="motion" aria-pressed="false">ลดแอนิเมชัน</button><button class="nav-create" data-open>เริ่มบันทึก <span aria-hidden="true">↗</span></button></nav>
+  </header>
+  <main>
+    <section class="hero story-scene" id="prologue" data-chapter="01">
+      <div class="scene-stage hero-stage">
+        <img class="scene-image hero-image" src="/images/grimoire.png" alt="สมุดหนังโบราณลอยอยู่ท่ามกลางซากปราสาทและหมอก" fetchpriority="high" />
+        <div class="scene-shade"></div><div class="mist mist-one" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="small-line"></span> THE FIRST PAGE IS YOURS</p>
+          <h1>The Unwritten<br /><em>Bestiary.</em></h1>
+          <p class="thai-title">ทุกตำนาน เริ่มต้นจากจินตนาการ</p>
+          <p class="intro">ในโลกที่ยังไม่มีใครค้นพบ<br />มีสิ่งมีชีวิตที่รอให้คุณเขียนมันขึ้นมา</p>
+          <a class="text-link" href="#whisper">เปิดหน้าถัดไป <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-caption"><span>THE FORGOTTEN ARCHIVE</span><span>VOL. I — YOUR IMAGINATION</span></div>
+        <div class="scroll-hint"><span class="scroll-stem"></span> SCROLL TO OPEN THE BOOK</div>
+      </div>
+    </section>
+    <section class="whisper" id="whisper">
+      <div class="whisper-stage">
+      <p class="eyebrow reveal">A WORLD BETWEEN THE PAGES</p>
+      <h2 class="reveal">บางเรื่องราวไม่ได้ถูกค้นพบ<br /><span>แต่ถูกปลุกให้มีชีวิต</span></h2>
+      <p class="reveal">หนึ่งความคิด หนึ่งรอยหมึก หนึ่งชีวิตที่ไม่เคยมีอยู่<br />นี่คือพื้นที่สำหรับตำนานที่มีเพียงคุณเท่านั้นที่เล่าได้</p>
+      <span class="whisper-line" aria-hidden="true"></span>
+      <button id="awaken" class="awaken-button">ปลุกแสงในสมุด <span aria-hidden="true">↗</span></button>
+      <p class="journey-hint">เลื่อนต่อ แล้วก้าวผ่านหน้ากระดาษ</p>
+      </div>
+    </section>
+    <section class="encounter story-scene" id="encounter" data-chapter="02">
+      <div class="scene-stage beast-stage">
+        <img class="scene-image beast-image" src="/images/warden.png" alt="กวางผู้พิทักษ์ป่าดวงตาสีทอง มีเขาราวกิ่งไม้โบราณ" loading="lazy" />
+        <div class="beast-shade"></div><div class="mist mist-two" aria-hidden="true"></div>
+        <div class="beast-copy">
+          <p class="eyebrow">FIELD NOTES / CREATURE NO. 001</p>
+          <span class="classification">ANCIENT SPIRIT · ผู้พิทักษ์</span>
+          <h2>The Hollow<br /><em>Warden.</em></h2>
+          <h3>ผู้เฝ้ารอในป่าลืมเลือน</h3>
+          <p>ว่ากันว่าเขาของมันจดจำทุกฤดูกาลที่โลกหลงลืม<br class="desktop-break" /> และแสงในดวงตาคือคำสัญญาสุดท้ายของป่า<br class="desktop-break" /> มันไม่เคยเอ่ยนาม… จนกระทั่งคุณเปิดสมุดเล่มนี้</p>
+          <dl><div><dt>ถิ่นอาศัย</dt><dd>ป่าลืมเลือน</dd></div><div><dt>ธาตุ</dt><dd>พฤกษา / วิญญาณ</dd></div><div><dt>ความหายาก</dt><dd>ตำนาน</dd></div></dl>
+          <button class="text-link" id="lore">อ่านบันทึกฉบับเต็ม <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="scene-footnote">AN IMAGINED CREATURE. AN UNWRITTEN WORLD.</p>
+      </div>
+    </section>
+    <section class="creation" id="create" data-chapter="03">
+      <p class="eyebrow reveal">YOUR STORY BEGINS HERE</p>
+      <p class="chapter-roman reveal">III</p>
+      <h2 class="reveal">What will you<br /><em>bring to life?</em></h2>
+      <p class="reveal">หน้าถัดไปยังว่างเปล่า<br />สัตว์อสูรตัวแรกของคุณจะมีเรื่องราวแบบไหน</p>
+      <button class="primary reveal" data-open>เขียนตำนานบทแรก <span aria-hidden="true">↗</span></button>
+      <p class="demo-label">INTERACTIVE DEMO · บันทึกบนเบราว์เซอร์นี้ · ยังไม่เชื่อมต่อ AI</p>
+      <article id="saved-entry" class="saved-entry" hidden><span class="eyebrow">YOUR FIRST FIELD NOTE</span><h3 id="saved-name"></h3><p id="saved-description"></p><button class="text-link" data-open>แก้ไขบันทึก <span aria-hidden="true">↗</span></button></article>
+      <footer><span>BOOK FANTASY © 2026</span><a href="#prologue">กลับสู่หน้าแรก ↑</a><span>CRAFTED FROM THE UNKNOWN</span></footer>
+    </section>
+  </main>
+  <aside class="chapter-rail" aria-label="เลือกบท"><a href="#prologue" aria-label="บท 1 สมุดโบราณ" class="active" aria-current="location">01</a><a href="#encounter" aria-label="บท 2 ผู้พิทักษ์">02</a><a href="#create" aria-label="บท 3 เขียนตำนาน">03</a></aside>
+  <div class="chapter-indicator" aria-hidden="true"><span id="chapter-number">01</span><span>/ 03</span></div>
+  <dialog id="entry-dialog" aria-labelledby="entry-heading" data-lenis-prevent>
+    <button class="close-dialog" data-close aria-label="ปิดหน้าบันทึก">×</button>
+    <p class="eyebrow">A NEW PAGE IN YOUR BESTIARY</p><h2 id="entry-heading">เขียนตำนานบทแรก</h2>
+    <p class="dialog-intro">ตั้งชื่อ และเล่าเรื่องสิ่งมีชีวิตในจินตนาการของคุณ</p>
+    <form id="entry-form"><label for="creature-name">ชื่อสัตว์อสูร</label><input id="creature-name" name="name" maxlength="80" required placeholder="เช่น มังกรผู้กลืนแสงจันทร์" autocomplete="off" /><label for="creature-story">เรื่องราวของมัน</label><textarea id="creature-story" name="story" rows="4" maxlength="1200" required placeholder="มันอาศัยอยู่ที่ไหน มีรูปร่างและพลังอย่างไร…"></textarea><p class="form-note">เดโมนี้เก็บข้อความไว้ในเบราว์เซอร์ ยังไม่ได้สร้างภาพด้วย AI</p><p id="form-error" role="alert"></p><button class="primary" type="submit">จารึกลงในสมุด <span aria-hidden="true">↗</span></button></form>
+  </dialog>
+  <dialog id="lore-dialog" aria-labelledby="lore-heading" data-lenis-prevent><button class="close-dialog" data-close aria-label="ปิดตำนาน">×</button><p class="eyebrow">ARCHIVE / 001</p><h2 id="lore-heading">ผู้เฝ้ารอในป่าลืมเลือน</h2><p>ก่อนที่ผู้คนจะรู้จักการตั้งชื่อให้ดวงดาว ป่าแห่งนี้มีผู้พิทักษ์อยู่แล้ว มันเดินผ่านฤดูกาลอย่างเงียบงัน เก็บความทรงจำของต้นไม้ทุกต้นไว้ในกิ่งเขา</p><p>เมื่อไม้ใหญ่ต้นสุดท้ายล้มลง รอยแตกสีทองก็ปรากฏบนร่างของมัน ไม่มีใครรู้ว่านั่นคือบาดแผล หรือแสงของชีวิตที่มันปกป้องเอาไว้</p><blockquote>“หากคุณได้ยินเสียงกิ่งไม้ในคืนที่ไร้ลม<br />จงอย่าเรียกหามัน เพียงจดจำว่าป่ายังมีชีวิต”</blockquote><p class="form-note">ตำนานตัวอย่างสำหรับเดโม Book Fantasy</p><button class="text-link" data-close>ปิดบันทึก ↗</button></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
